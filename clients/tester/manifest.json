@@ -1,0 +1,43 @@
+{
+  "format": "standalonepos-update-manifest-v1",
+  "product": "StandalonePOS",
+  "version": "0.10.8",
+  "channel": "stable",
+  "publishedAtUtc": "2026-12-28T09:24:24.7092208Z",
+  "package": {
+    "fileName": "StandalonePOS-0.10.8-win-x64.zip",
+    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.8/StandalonePOS-0.10.8-win-x64.zip",
+    "sizeBytes": 55901301,
+    "sha256": "8924a3a3dca0e2d48959e820e19dbcaa64afb32a077485ef8d6f8c27833dffbb"
+  },
+  "minSupportedVersion": "0.10.0",
+  "minPostgresVersion": "14",
+  "requiredCentralSchema": null,
+  "latestMigration": "20261228071855_AddTaxGroupsAndPriceListGrid",
+  "minUpdaterVersion": 1,
+  "mandatory": false,
+  "mandatoryAfterUtc": null,
+  "targets": {
+    "mode": "clients",
+    "clientIds": [
+      "pos-rr3t2kv8"
+    ],
+    "licenseIds": [],
+    "installationIds": []
+  },
+  "blocked": {
+    "clientIds": [],
+    "licenseIds": [],
+    "installationIds": []
+  },
+  "releaseNotes": {
+    "en": "Tester feedback 0.10.8: SAP-style Tax Groups with Pakistan defaults, 7 POS default reports, 5 default Price Lists, searchable Code\u002BName dropdown, Disassembly Relationship Map, Global Quick Search, SuperAdmin editable role permissions.",
+    "ur": "Tester feedback 0.10.8: Tax Groups, 7 POS reports, 5 Price Lists, searchable dropdown, Relationship Map, Quick Search, SuperAdmin role permissions."
+  },
+  "replacePaths": [
+    "app/",
+    "scripts/",
+    "*.bat",
+    "README.txt"
+  ]
+}
