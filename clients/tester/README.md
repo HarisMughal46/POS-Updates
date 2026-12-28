@@ -7,15 +7,16 @@
 
 | Version | Date | Client code | Changes | Download |
 |---|---|---|---|---|
+| 0.10.10 | 2026-12-28 | `pos-rr3t2kv8` | IIS update fix: files are swapped inside the app folder instead of moving it; health check fix after swap; old Update Failed message clears automatically; update screens, banner and offline page in English only | [StandalonePOS-0.10.10-win-x64.zip](https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.10/StandalonePOS-0.10.10-win-x64.zip) · [Offline update bundle](https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.10/StandalonePOS-0.10.10-update.zip) |
 | 0.10.9 | 2026-12-28 | `pos-rr3t2kv8` | Windows PowerShell 5.1 signature verification and updater script syntax fix; IIS detached updater, file-lock retries and port detection; Update.bat pauses on errors; animated update loader with elapsed timer and 2-minute timeout fallback | [StandalonePOS-0.10.9-win-x64.zip](https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.9/StandalonePOS-0.10.9-win-x64.zip) · [Offline update bundle](https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.9/StandalonePOS-0.10.9-update.zip) |
 | 0.10.8 | 2026-12-28 | `pos-rr3t2kv8` | SAP-style Tax Groups Setup with Pakistan defaults; 7 POS default reports (Selection Criteria + Register Book); 5 default Price Lists with auto-populated products and SAP grid; searchable Code + Name dropdown; Disassembly Relationship Map; Global Keyboard Quick Search; SuperAdmin editable role permissions | [StandalonePOS-0.10.8-win-x64.zip](https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.8/StandalonePOS-0.10.8-win-x64.zip) |
 
 ## Files in this folder
 
-- [manifest.json](manifest.json): signed 0.10.9 update manifest (zip link, size, SHA-256, targets).
+- [manifest.json](manifest.json): signed 0.10.10 update manifest (zip link, size, SHA-256, targets).
 - [manifest.sig](manifest.sig): signature of `manifest.json`.
-- [channel-stable-index.json](channel-stable-index.json) / [channel-stable-index.sig](channel-stable-index.sig): copy of the signed stable channel index that points to 0.10.9.
-- Release page: [v0.10.9](https://github.com/HarisMughal46/POS-Updates/releases/tag/v0.10.9)
-- Offline USB bundle: [StandalonePOS-0.10.9-update.zip](https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.9/StandalonePOS-0.10.9-update.zip)
+- [channel-stable-index.json](channel-stable-index.json) / [channel-stable-index.sig](channel-stable-index.sig): copy of the signed stable channel index that points to 0.10.10.
+- Release page: [v0.10.10](https://github.com/HarisMughal46/POS-Updates/releases/tag/v0.10.10)
+- Offline USB bundle: [StandalonePOS-0.10.10-update.zip](https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.10/StandalonePOS-0.10.10-update.zip)
 
-Zip SHA-256: `78d4fd60067430945616ce4f7761e49867ff1a5e1d43abf13ab1305571f79099`
+Zip SHA-256: `52be17cf544763fb63d1d465072cd492eebbb25c6587aef754de7a0c9008fb6f`

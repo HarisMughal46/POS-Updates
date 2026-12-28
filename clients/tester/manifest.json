@@ -1,14 +1,14 @@
 {
   "format": "standalonepos-update-manifest-v1",
   "product": "StandalonePOS",
-  "version": "0.10.9",
+  "version": "0.10.10",
   "channel": "stable",
-  "publishedAtUtc": "2026-12-28T10:26:35.6973622Z",
+  "publishedAtUtc": "2026-12-28T11:20:15.3609008Z",
   "package": {
-    "fileName": "StandalonePOS-0.10.9-win-x64.zip",
-    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.9/StandalonePOS-0.10.9-win-x64.zip",
-    "sizeBytes": 55905321,
-    "sha256": "78d4fd60067430945616ce4f7761e49867ff1a5e1d43abf13ab1305571f79099"
+    "fileName": "StandalonePOS-0.10.10-win-x64.zip",
+    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.10/StandalonePOS-0.10.10-win-x64.zip",
+    "sizeBytes": 55908242,
+    "sha256": "52be17cf544763fb63d1d465072cd492eebbb25c6587aef754de7a0c9008fb6f"
   },
   "minSupportedVersion": "0.10.0",
   "minPostgresVersion": "14",
@@ -31,8 +31,8 @@
     "installationIds": []
   },
   "releaseNotes": {
-    "en": "StandalonePOS 0.10.9: fixes automatic updates on Windows PowerShell 5.1 and IIS, pauses Update.bat on errors, and adds an animated update loader with elapsed timer and 2-minute timeout message.",
-    "ur": "StandalonePOS 0.10.9: Windows PowerShell 5.1 aur IIS par auto-update ki durustgi, Update.bat error par pause, aur update screen par animated loader, timer aur 2-minute timeout message."
+    "en": "StandalonePOS 0.10.10: IIS update fix (files are swapped inside the app folder), health check fix, old Update Failed message clears automatically, update screens in English.",
+    "ur": "StandalonePOS 0.10.10: IIS update fix (files are swapped inside the app folder), health check fix, old Update Failed message clears automatically, update screens in English."
   },
   "replacePaths": [
     "app/",
