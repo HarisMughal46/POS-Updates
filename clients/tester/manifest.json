@@ -1,14 +1,14 @@
 {
   "format": "standalonepos-update-manifest-v1",
   "product": "StandalonePOS",
-  "version": "0.10.10",
+  "version": "0.10.11",
   "channel": "stable",
-  "publishedAtUtc": "2026-12-28T11:20:15.3609008Z",
+  "publishedAtUtc": "2026-12-28T13:47:04.1213915Z",
   "package": {
-    "fileName": "StandalonePOS-0.10.10-win-x64.zip",
-    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.10/StandalonePOS-0.10.10-win-x64.zip",
-    "sizeBytes": 55908242,
-    "sha256": "52be17cf544763fb63d1d465072cd492eebbb25c6587aef754de7a0c9008fb6f"
+    "fileName": "StandalonePOS-0.10.11-win-x64.zip",
+    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.11/StandalonePOS-0.10.11-win-x64.zip",
+    "sizeBytes": 55909661,
+    "sha256": "ee3e772853e642938de1ecf7c28fe322abdfb39bdc6638e334b1d0292e610084"
   },
   "minSupportedVersion": "0.10.0",
   "minPostgresVersion": "14",
@@ -31,8 +31,8 @@
     "installationIds": []
   },
   "releaseNotes": {
-    "en": "StandalonePOS 0.10.10: IIS update fix (files are swapped inside the app folder), health check fix, old Update Failed message clears automatically, update screens in English.",
-    "ur": "StandalonePOS 0.10.10: IIS update fix (files are swapped inside the app folder), health check fix, old Update Failed message clears automatically, update screens in English."
+    "en": "StandalonePOS 0.10.11: permanent Run.bat vs IIS hosting detection fix, safe wwwroot folder copy, automatic cleanup of lingering API processes, and partial-failure restore safety.",
+    "ur": "StandalonePOS 0.10.11: permanent Run.bat vs IIS hosting detection fix, safe wwwroot folder copy, automatic cleanup of lingering API processes, and partial-failure restore safety."
   },
   "replacePaths": [
     "app/",
