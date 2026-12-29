@@ -1,14 +1,14 @@
 {
   "format": "standalonepos-update-manifest-v1",
   "product": "StandalonePOS",
-  "version": "0.10.12",
+  "version": "0.10.13",
   "channel": "stable",
-  "publishedAtUtc": "2026-12-29T06:20:28.8052681Z",
+  "publishedAtUtc": "2026-12-29T07:27:26.4538407Z",
   "package": {
-    "fileName": "StandalonePOS-0.10.12-win-x64.zip",
-    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.12/StandalonePOS-0.10.12-win-x64.zip",
-    "sizeBytes": 55910565,
-    "sha256": "2f255e26501042c639fd7221b66ef17b5d7becc4d0ccce3fc0cfe19a7f40fc61"
+    "fileName": "StandalonePOS-0.10.13-win-x64.zip",
+    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.13/StandalonePOS-0.10.13-win-x64.zip",
+    "sizeBytes": 55920203,
+    "sha256": "9b58d42a15eb04b06984ddcdb448fc6f5197dd15775f161576454803f088e869"
   },
   "minSupportedVersion": "0.10.0",
   "minPostgresVersion": "14",
@@ -32,8 +32,8 @@
     "installationIds": []
   },
   "releaseNotes": {
-    "en": "StandalonePOS 0.10.12: fixes updates being silently undone by startup recovery, verifies the installed version after every update, and shows updates to Administrators only.",
-    "ur": "StandalonePOS 0.10.12: fixes updates being silently undone by startup recovery, verifies the installed version after every update, and shows updates to Administrators only."
+    "en": "StandalonePOS 0.10.13: automatically retries and resumes stalled update downloads, resets stuck updates, fixes update hosting detection and restores the previous version after a failed update, preserves configuration, and adds an optional separate IIS folder.",
+    "ur": "StandalonePOS 0.10.13: automatically retries and resumes stalled update downloads, resets stuck updates, fixes update hosting detection and restores the previous version after a failed update, preserves configuration, and adds an optional separate IIS folder."
   },
   "replacePaths": [
     "app/",
