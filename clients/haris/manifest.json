@@ -1,14 +1,14 @@
 {
   "format": "standalonepos-update-manifest-v1",
   "product": "StandalonePOS",
-  "version": "0.10.14",
+  "version": "0.10.15",
   "channel": "stable",
-  "publishedAtUtc": "2026-12-29T08:09:40.922353Z",
+  "publishedAtUtc": "2026-12-29T08:47:38.8448746Z",
   "package": {
-    "fileName": "StandalonePOS-0.10.14-win-x64.zip",
-    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.14/StandalonePOS-0.10.14-win-x64.zip",
-    "sizeBytes": 55921696,
-    "sha256": "cd26c2a02f636f6b2aea877db105a39506e93bbc694cc220c2742c1a966f2d55"
+    "fileName": "StandalonePOS-0.10.15-win-x64.zip",
+    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.15/StandalonePOS-0.10.15-win-x64.zip",
+    "sizeBytes": 55932061,
+    "sha256": "1c0af4fee552bea78adf56f6637f215f0d45a9ec7104cb9e7f80e47e8a96907d"
   },
   "minSupportedVersion": "0.10.0",
   "minPostgresVersion": "14",
@@ -32,8 +32,8 @@
     "installationIds": []
   },
   "releaseNotes": {
-    "en": "StandalonePOS 0.10.14: adds a Cancel button for an in-progress update download. The partial download is kept and resumes when you select Update now again.",
-    "ur": "StandalonePOS 0.10.14: adds a Cancel button for an in-progress update download. The partial download is kept and resumes when you select Update now again."
+    "en": "StandalonePOS 0.10.15: Update now downloads in the background, so refreshing or closing the page no longer stops the download. Settings \u003E Updates shows live download status: downloaded MB, speed, time left, attempt and the reason when the download stalls.",
+    "ur": "StandalonePOS 0.10.15: Update now downloads in the background, so refreshing or closing the page no longer stops the download. Settings \u003E Updates shows live download status: downloaded MB, speed, time left, attempt and the reason when the download stalls."
   },
   "replacePaths": [
     "app/",
