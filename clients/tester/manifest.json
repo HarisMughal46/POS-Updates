@@ -1,14 +1,14 @@
 {
   "format": "standalonepos-update-manifest-v1",
   "product": "StandalonePOS",
-  "version": "0.10.11",
+  "version": "0.10.12",
   "channel": "stable",
-  "publishedAtUtc": "2026-12-28T13:47:04.1213915Z",
+  "publishedAtUtc": "2026-12-29T06:11:32.0487224Z",
   "package": {
-    "fileName": "StandalonePOS-0.10.11-win-x64.zip",
-    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.11/StandalonePOS-0.10.11-win-x64.zip",
-    "sizeBytes": 55909661,
-    "sha256": "ee3e772853e642938de1ecf7c28fe322abdfb39bdc6638e334b1d0292e610084"
+    "fileName": "StandalonePOS-0.10.12-win-x64.zip",
+    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.12/StandalonePOS-0.10.12-win-x64.zip",
+    "sizeBytes": 55910565,
+    "sha256": "2f255e26501042c639fd7221b66ef17b5d7becc4d0ccce3fc0cfe19a7f40fc61"
   },
   "minSupportedVersion": "0.10.0",
   "minPostgresVersion": "14",
@@ -31,8 +31,8 @@
     "installationIds": []
   },
   "releaseNotes": {
-    "en": "StandalonePOS 0.10.11: permanent Run.bat vs IIS hosting detection fix, safe wwwroot folder copy, automatic cleanup of lingering API processes, and partial-failure restore safety.",
-    "ur": "StandalonePOS 0.10.11: permanent Run.bat vs IIS hosting detection fix, safe wwwroot folder copy, automatic cleanup of lingering API processes, and partial-failure restore safety."
+    "en": "StandalonePOS 0.10.12: fixes updates being silently undone by startup recovery, verifies the installed version after every update, and shows updates to Administrators only.",
+    "ur": "StandalonePOS 0.10.12: fixes updates being silently undone by startup recovery, verifies the installed version after every update, and shows updates to Administrators only."
   },
   "replacePaths": [
     "app/",
