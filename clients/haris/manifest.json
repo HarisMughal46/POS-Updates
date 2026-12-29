@@ -1,0 +1,44 @@
+{
+  "format": "standalonepos-update-manifest-v1",
+  "product": "StandalonePOS",
+  "version": "0.10.12",
+  "channel": "stable",
+  "publishedAtUtc": "2026-12-29T06:20:28.8052681Z",
+  "package": {
+    "fileName": "StandalonePOS-0.10.12-win-x64.zip",
+    "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.12/StandalonePOS-0.10.12-win-x64.zip",
+    "sizeBytes": 55910565,
+    "sha256": "2f255e26501042c639fd7221b66ef17b5d7becc4d0ccce3fc0cfe19a7f40fc61"
+  },
+  "minSupportedVersion": "0.10.0",
+  "minPostgresVersion": "14",
+  "requiredCentralSchema": null,
+  "latestMigration": "20261228071855_AddTaxGroupsAndPriceListGrid",
+  "minUpdaterVersion": 1,
+  "mandatory": false,
+  "mandatoryAfterUtc": null,
+  "targets": {
+    "mode": "clients",
+    "clientIds": [
+      "pos-rr3t2kv8",
+      "pos-865vmwhx"
+    ],
+    "licenseIds": [],
+    "installationIds": []
+  },
+  "blocked": {
+    "clientIds": [],
+    "licenseIds": [],
+    "installationIds": []
+  },
+  "releaseNotes": {
+    "en": "StandalonePOS 0.10.12: fixes updates being silently undone by startup recovery, verifies the installed version after every update, and shows updates to Administrators only.",
+    "ur": "StandalonePOS 0.10.12: fixes updates being silently undone by startup recovery, verifies the installed version after every update, and shows updates to Administrators only."
+  },
+  "replacePaths": [
+    "app/",
+    "scripts/",
+    "*.bat",
+    "README.txt"
+  ]
+}

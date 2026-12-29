@@ -11,3 +11,4 @@ Each client has its own folder under `clients/` with its update history and link
 | Client | Client code | Folder | Latest update |
 |---|---|---|---|
 | Tester | `pos-rr3t2kv8` | [clients/tester/](clients/tester/) | 0.10.12 |
+| Haris | `pos-865vmwhx` | [clients/haris/](clients/haris/) | 0.10.12 |

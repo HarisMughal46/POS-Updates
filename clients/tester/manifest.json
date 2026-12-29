@@ -3,7 +3,7 @@
   "product": "StandalonePOS",
   "version": "0.10.12",
   "channel": "stable",
-  "publishedAtUtc": "2026-12-29T06:11:32.0487224Z",
+  "publishedAtUtc": "2026-12-29T06:20:28.8052681Z",
   "package": {
     "fileName": "StandalonePOS-0.10.12-win-x64.zip",
     "url": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.12/StandalonePOS-0.10.12-win-x64.zip",
@@ -20,7 +20,8 @@
   "targets": {
     "mode": "clients",
     "clientIds": [
-      "pos-rr3t2kv8"
+      "pos-rr3t2kv8",
+      "pos-865vmwhx"
     ],
     "licenseIds": [],
     "installationIds": []

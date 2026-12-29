@@ -2,5 +2,5 @@
   "format": "standalonepos-update-signature-v1",
   "keyId": "3f6a2ad4cc22d072",
   "algorithm": "ecdsa-p256-sha256",
-  "signature": "xbuy5vJcMgOrEF8wBjjDPdWNDatsmvi0sz\u002B7sRO5Sq8PfwqRDRaFIypMsaUJAjVM01VzhuWr6T/gnGbu8SQzvQ=="
+  "signature": "mmfje98sP0hZNjOop0HhNrj2ZPqxI\u002BIUerOMyX52HL74Xtb10Zw4TurQlJD3KYzD4p\u002BzIaQlui4d\u002BMbgip\u002B/jA=="
 }

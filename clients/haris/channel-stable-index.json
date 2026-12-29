@@ -1,0 +1,102 @@
+{
+  "format": "standalonepos-update-index-v1",
+  "channel": "stable",
+  "sequence": 6,
+  "issuedAtUtc": "2026-12-29T06:20:30.3314845Z",
+  "expiresAtUtc": "2027-03-29T06:20:30.3315023Z",
+  "releases": [
+    {
+      "version": "0.10.12",
+      "manifestUrl": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.12/manifest.json",
+      "manifestSha256": "2536d6559d68a5dd664644bea395fb465f294588ce8a2707c0764a33171f8d27",
+      "targets": {
+        "mode": "clients",
+        "clientIds": [
+          "pos-rr3t2kv8",
+          "pos-865vmwhx"
+        ],
+        "licenseIds": [],
+        "installationIds": []
+      },
+      "blocked": {
+        "clientIds": [],
+        "licenseIds": [],
+        "installationIds": []
+      }
+    },
+    {
+      "version": "0.10.11",
+      "manifestUrl": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.11/manifest.json",
+      "manifestSha256": "6bec2708e59c56bf100946b9083517c34931148b23bd8b99fcc517ad9a8c6b90",
+      "targets": {
+        "mode": "clients",
+        "clientIds": [
+          "pos-rr3t2kv8"
+        ],
+        "licenseIds": [],
+        "installationIds": []
+      },
+      "blocked": {
+        "clientIds": [],
+        "licenseIds": [],
+        "installationIds": []
+      }
+    },
+    {
+      "version": "0.10.10",
+      "manifestUrl": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.10/manifest.json",
+      "manifestSha256": "ebfeddb4ad5dcf9c56bddc8b65b70fba9c7c89df8e30485a00edf0774345f48b",
+      "targets": {
+        "mode": "clients",
+        "clientIds": [
+          "pos-rr3t2kv8"
+        ],
+        "licenseIds": [],
+        "installationIds": []
+      },
+      "blocked": {
+        "clientIds": [],
+        "licenseIds": [],
+        "installationIds": []
+      }
+    },
+    {
+      "version": "0.10.9",
+      "manifestUrl": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.9/manifest.json",
+      "manifestSha256": "3f1f64510e03e3c753e0158595c7e198da50106cd20856010694d27f408a5a2c",
+      "targets": {
+        "mode": "clients",
+        "clientIds": [
+          "pos-rr3t2kv8"
+        ],
+        "licenseIds": [],
+        "installationIds": []
+      },
+      "blocked": {
+        "clientIds": [],
+        "licenseIds": [],
+        "installationIds": []
+      }
+    },
+    {
+      "version": "0.10.8",
+      "manifestUrl": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.8/manifest.json",
+      "manifestSha256": "bfd97cb94fd2bb51a17e03d109f967b6931e766ec28f21a85b15389518f29664",
+      "targets": {
+        "mode": "clients",
+        "clientIds": [
+          "pos-rr3t2kv8"
+        ],
+        "licenseIds": [],
+        "installationIds": []
+      },
+      "blocked": {
+        "clientIds": [],
+        "licenseIds": [],
+        "installationIds": []
+      }
+    }
+  ],
+  "recalledVersions": [],
+  "minAllowedVersion": "0.10.6"
+}
