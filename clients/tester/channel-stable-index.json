@@ -1,10 +1,29 @@
 {
   "format": "standalonepos-update-index-v1",
   "channel": "stable",
-  "sequence": 7,
-  "issuedAtUtc": "2026-12-29T07:27:27.9431157Z",
-  "expiresAtUtc": "2027-03-29T07:27:27.9431337Z",
+  "sequence": 8,
+  "issuedAtUtc": "2026-12-29T08:09:42.4719209Z",
+  "expiresAtUtc": "2027-03-29T08:09:42.4719381Z",
   "releases": [
+    {
+      "version": "0.10.14",
+      "manifestUrl": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.14/manifest.json",
+      "manifestSha256": "f76e0c094d997e8133ec16d0a7c235695ce71a5375f616f8d8a213497ba5ffc4",
+      "targets": {
+        "mode": "clients",
+        "clientIds": [
+          "pos-rr3t2kv8",
+          "pos-865vmwhx"
+        ],
+        "licenseIds": [],
+        "installationIds": []
+      },
+      "blocked": {
+        "clientIds": [],
+        "licenseIds": [],
+        "installationIds": []
+      }
+    },
     {
       "version": "0.10.13",
       "manifestUrl": "https://github.com/HarisMughal46/POS-Updates/releases/download/v0.10.13/manifest.json",
